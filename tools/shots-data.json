@@ -1,0 +1,1839 @@
+{
+  "bots": [
+    {
+      "id": "sprint",
+      "name": "Sprint",
+      "tagline": "Low volume, wins small orders cheap"
+    },
+    {
+      "id": "marge",
+      "name": "Marge",
+      "tagline": "Margin first, bids near the ceiling"
+    },
+    {
+      "id": "taktik-v1",
+      "name": "Taktik v1",
+      "tagline": "Adaptive, steady margin"
+    },
+    {
+      "id": "taktik-v2",
+      "name": "Taktik v2",
+      "tagline": "Adaptive, aggressive + capacity reserve"
+    },
+    {
+      "id": "zufall-fix",
+      "name": "Zufall-fix",
+      "tagline": "Seeded pseudo-random, fully replayable"
+    }
+  ],
+  "duel": {
+    "seed": "arena-42",
+    "hash": "d402136778aeb",
+    "result": "Taktik v2 wins",
+    "first": "Taktik v2",
+    "second": "Zufall-fix",
+    "totals": {
+      "first": 136,
+      "second": 68
+    },
+    "entries": [
+      {
+        "leg": 1,
+        "n": 1,
+        "size": 3,
+        "ceiling": 23,
+        "cost": 9,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": 18,
+        "bidB": null,
+        "validA": true,
+        "validB": false,
+        "winner": "Taktik v2",
+        "winnerSeat": "A",
+        "profit": 9,
+        "explanation": "Taktik v2 (Seat A) bid 18; Zufall-fix (Seat B) passed. Only one valid bid. Taktik v2 spends 3 capacity and earns 9 (bid − cost 9).",
+        "capacityAfter": {
+          "A": 21,
+          "B": 24
+        },
+        "running": {
+          "first": 9,
+          "second": 0
+        }
+      },
+      {
+        "leg": 1,
+        "n": 2,
+        "size": 1,
+        "ceiling": 10,
+        "cost": 3,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": 8,
+        "bidB": 10,
+        "validA": true,
+        "validB": true,
+        "winner": "Taktik v2",
+        "winnerSeat": "A",
+        "profit": 5,
+        "explanation": "Taktik v2 (Seat A) bid 8; Zufall-fix (Seat B) bid 10. Lowest valid bid wins. Taktik v2 spends 1 capacity and earns 5 (bid − cost 3).",
+        "capacityAfter": {
+          "A": 20,
+          "B": 24
+        },
+        "running": {
+          "first": 14,
+          "second": 0
+        }
+      },
+      {
+        "leg": 1,
+        "n": 3,
+        "size": 5,
+        "ceiling": 16,
+        "cost": 15,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": null,
+        "bidB": 16,
+        "validA": false,
+        "validB": true,
+        "winner": "Zufall-fix",
+        "winnerSeat": "B",
+        "profit": 1,
+        "explanation": "Taktik v2 (Seat A) passed; Zufall-fix (Seat B) bid 16. Only one valid bid. Zufall-fix spends 5 capacity and earns 1 (bid − cost 15).",
+        "capacityAfter": {
+          "A": 20,
+          "B": 19
+        },
+        "running": {
+          "first": 14,
+          "second": 1
+        }
+      },
+      {
+        "leg": 1,
+        "n": 4,
+        "size": 3,
+        "ceiling": 19,
+        "cost": 9,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": 16,
+        "bidB": 17,
+        "validA": true,
+        "validB": true,
+        "winner": "Taktik v2",
+        "winnerSeat": "A",
+        "profit": 7,
+        "explanation": "Taktik v2 (Seat A) bid 16; Zufall-fix (Seat B) bid 17. Lowest valid bid wins. Taktik v2 spends 3 capacity and earns 7 (bid − cost 9).",
+        "capacityAfter": {
+          "A": 17,
+          "B": 19
+        },
+        "running": {
+          "first": 21,
+          "second": 1
+        }
+      },
+      {
+        "leg": 1,
+        "n": 5,
+        "size": 3,
+        "ceiling": 8,
+        "cost": 9,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Taktik v2 (Seat A) passed; Zufall-fix (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 17,
+          "B": 19
+        },
+        "running": {
+          "first": 21,
+          "second": 1
+        }
+      },
+      {
+        "leg": 1,
+        "n": 6,
+        "size": 2,
+        "ceiling": 21,
+        "cost": 6,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": 16,
+        "bidB": 12,
+        "validA": true,
+        "validB": true,
+        "winner": "Zufall-fix",
+        "winnerSeat": "B",
+        "profit": 6,
+        "explanation": "Taktik v2 (Seat A) bid 16; Zufall-fix (Seat B) bid 12. Lowest valid bid wins. Zufall-fix spends 2 capacity and earns 6 (bid − cost 6).",
+        "capacityAfter": {
+          "A": 17,
+          "B": 17
+        },
+        "running": {
+          "first": 21,
+          "second": 7
+        }
+      },
+      {
+        "leg": 1,
+        "n": 7,
+        "size": 2,
+        "ceiling": 26,
+        "cost": 6,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": 19,
+        "bidB": 17,
+        "validA": true,
+        "validB": true,
+        "winner": "Zufall-fix",
+        "winnerSeat": "B",
+        "profit": 11,
+        "explanation": "Taktik v2 (Seat A) bid 19; Zufall-fix (Seat B) bid 17. Lowest valid bid wins. Zufall-fix spends 2 capacity and earns 11 (bid − cost 6).",
+        "capacityAfter": {
+          "A": 17,
+          "B": 15
+        },
+        "running": {
+          "first": 21,
+          "second": 18
+        }
+      },
+      {
+        "leg": 1,
+        "n": 8,
+        "size": 1,
+        "ceiling": 19,
+        "cost": 3,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": 13,
+        "bidB": null,
+        "validA": true,
+        "validB": false,
+        "winner": "Taktik v2",
+        "winnerSeat": "A",
+        "profit": 10,
+        "explanation": "Taktik v2 (Seat A) bid 13; Zufall-fix (Seat B) passed. Only one valid bid. Taktik v2 spends 1 capacity and earns 10 (bid − cost 3).",
+        "capacityAfter": {
+          "A": 16,
+          "B": 15
+        },
+        "running": {
+          "first": 31,
+          "second": 18
+        }
+      },
+      {
+        "leg": 1,
+        "n": 9,
+        "size": 3,
+        "ceiling": 14,
+        "cost": 9,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": null,
+        "bidB": 11,
+        "validA": false,
+        "validB": true,
+        "winner": "Zufall-fix",
+        "winnerSeat": "B",
+        "profit": 2,
+        "explanation": "Taktik v2 (Seat A) passed; Zufall-fix (Seat B) bid 11. Only one valid bid. Zufall-fix spends 3 capacity and earns 2 (bid − cost 9).",
+        "capacityAfter": {
+          "A": 16,
+          "B": 12
+        },
+        "running": {
+          "first": 31,
+          "second": 20
+        }
+      },
+      {
+        "leg": 1,
+        "n": 10,
+        "size": 2,
+        "ceiling": 18,
+        "cost": 6,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": 14,
+        "bidB": null,
+        "validA": true,
+        "validB": false,
+        "winner": "Taktik v2",
+        "winnerSeat": "A",
+        "profit": 8,
+        "explanation": "Taktik v2 (Seat A) bid 14; Zufall-fix (Seat B) passed. Only one valid bid. Taktik v2 spends 2 capacity and earns 8 (bid − cost 6).",
+        "capacityAfter": {
+          "A": 14,
+          "B": 12
+        },
+        "running": {
+          "first": 39,
+          "second": 20
+        }
+      },
+      {
+        "leg": 1,
+        "n": 11,
+        "size": 2,
+        "ceiling": 26,
+        "cost": 6,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": 19,
+        "bidB": null,
+        "validA": true,
+        "validB": false,
+        "winner": "Taktik v2",
+        "winnerSeat": "A",
+        "profit": 13,
+        "explanation": "Taktik v2 (Seat A) bid 19; Zufall-fix (Seat B) passed. Only one valid bid. Taktik v2 spends 2 capacity and earns 13 (bid − cost 6).",
+        "capacityAfter": {
+          "A": 12,
+          "B": 12
+        },
+        "running": {
+          "first": 52,
+          "second": 20
+        }
+      },
+      {
+        "leg": 1,
+        "n": 12,
+        "size": 4,
+        "ceiling": 16,
+        "cost": 12,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": null,
+        "bidB": 15,
+        "validA": false,
+        "validB": true,
+        "winner": "Zufall-fix",
+        "winnerSeat": "B",
+        "profit": 3,
+        "explanation": "Taktik v2 (Seat A) passed; Zufall-fix (Seat B) bid 15. Only one valid bid. Zufall-fix spends 4 capacity and earns 3 (bid − cost 12).",
+        "capacityAfter": {
+          "A": 12,
+          "B": 8
+        },
+        "running": {
+          "first": 52,
+          "second": 23
+        }
+      },
+      {
+        "leg": 1,
+        "n": 13,
+        "size": 5,
+        "ceiling": 9,
+        "cost": 15,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Taktik v2 (Seat A) passed; Zufall-fix (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 12,
+          "B": 8
+        },
+        "running": {
+          "first": 52,
+          "second": 23
+        }
+      },
+      {
+        "leg": 1,
+        "n": 14,
+        "size": 1,
+        "ceiling": 19,
+        "cost": 3,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": 13,
+        "bidB": 11,
+        "validA": true,
+        "validB": true,
+        "winner": "Zufall-fix",
+        "winnerSeat": "B",
+        "profit": 8,
+        "explanation": "Taktik v2 (Seat A) bid 13; Zufall-fix (Seat B) bid 11. Lowest valid bid wins. Zufall-fix spends 1 capacity and earns 8 (bid − cost 3).",
+        "capacityAfter": {
+          "A": 12,
+          "B": 7
+        },
+        "running": {
+          "first": 52,
+          "second": 31
+        }
+      },
+      {
+        "leg": 1,
+        "n": 15,
+        "size": 5,
+        "ceiling": 21,
+        "cost": 15,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Taktik v2 (Seat A) passed; Zufall-fix (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 12,
+          "B": 7
+        },
+        "running": {
+          "first": 52,
+          "second": 31
+        }
+      },
+      {
+        "leg": 1,
+        "n": 16,
+        "size": 4,
+        "ceiling": 13,
+        "cost": 12,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": null,
+        "bidB": 13,
+        "validA": false,
+        "validB": true,
+        "winner": "Zufall-fix",
+        "winnerSeat": "B",
+        "profit": 1,
+        "explanation": "Taktik v2 (Seat A) passed; Zufall-fix (Seat B) bid 13. Only one valid bid. Zufall-fix spends 4 capacity and earns 1 (bid − cost 12).",
+        "capacityAfter": {
+          "A": 12,
+          "B": 3
+        },
+        "running": {
+          "first": 52,
+          "second": 32
+        }
+      },
+      {
+        "leg": 1,
+        "n": 17,
+        "size": 4,
+        "ceiling": 27,
+        "cost": 12,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": 22,
+        "bidB": null,
+        "validA": true,
+        "validB": false,
+        "winner": "Taktik v2",
+        "winnerSeat": "A",
+        "profit": 10,
+        "explanation": "Taktik v2 (Seat A) bid 22; Zufall-fix (Seat B) passed. Only one valid bid. Taktik v2 spends 4 capacity and earns 10 (bid − cost 12).",
+        "capacityAfter": {
+          "A": 8,
+          "B": 3
+        },
+        "running": {
+          "first": 62,
+          "second": 32
+        }
+      },
+      {
+        "leg": 1,
+        "n": 18,
+        "size": 4,
+        "ceiling": 8,
+        "cost": 12,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Taktik v2 (Seat A) passed; Zufall-fix (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 8,
+          "B": 3
+        },
+        "running": {
+          "first": 62,
+          "second": 32
+        }
+      },
+      {
+        "leg": 1,
+        "n": 19,
+        "size": 5,
+        "ceiling": 10,
+        "cost": 15,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Taktik v2 (Seat A) passed; Zufall-fix (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 8,
+          "B": 3
+        },
+        "running": {
+          "first": 62,
+          "second": 32
+        }
+      },
+      {
+        "leg": 1,
+        "n": 20,
+        "size": 1,
+        "ceiling": 8,
+        "cost": 3,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": 6,
+        "bidB": 4,
+        "validA": true,
+        "validB": true,
+        "winner": "Zufall-fix",
+        "winnerSeat": "B",
+        "profit": 1,
+        "explanation": "Taktik v2 (Seat A) bid 6; Zufall-fix (Seat B) bid 4. Lowest valid bid wins. Zufall-fix spends 1 capacity and earns 1 (bid − cost 3).",
+        "capacityAfter": {
+          "A": 8,
+          "B": 2
+        },
+        "running": {
+          "first": 62,
+          "second": 33
+        }
+      },
+      {
+        "leg": 1,
+        "n": 21,
+        "size": 4,
+        "ceiling": 19,
+        "cost": 12,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Taktik v2 (Seat A) passed; Zufall-fix (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 8,
+          "B": 2
+        },
+        "running": {
+          "first": 62,
+          "second": 33
+        }
+      },
+      {
+        "leg": 1,
+        "n": 22,
+        "size": 4,
+        "ceiling": 14,
+        "cost": 12,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Taktik v2 (Seat A) passed; Zufall-fix (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 8,
+          "B": 2
+        },
+        "running": {
+          "first": 62,
+          "second": 33
+        }
+      },
+      {
+        "leg": 1,
+        "n": 23,
+        "size": 2,
+        "ceiling": 15,
+        "cost": 6,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": 12,
+        "bidB": 9,
+        "validA": true,
+        "validB": true,
+        "winner": "Zufall-fix",
+        "winnerSeat": "B",
+        "profit": 3,
+        "explanation": "Taktik v2 (Seat A) bid 12; Zufall-fix (Seat B) bid 9. Lowest valid bid wins. Zufall-fix spends 2 capacity and earns 3 (bid − cost 6).",
+        "capacityAfter": {
+          "A": 8,
+          "B": 0
+        },
+        "running": {
+          "first": 62,
+          "second": 36
+        }
+      },
+      {
+        "leg": 1,
+        "n": 24,
+        "size": 4,
+        "ceiling": 9,
+        "cost": 12,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Taktik v2 (Seat A) passed; Zufall-fix (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 8,
+          "B": 0
+        },
+        "running": {
+          "first": 62,
+          "second": 36
+        }
+      },
+      {
+        "leg": 1,
+        "n": 25,
+        "size": 2,
+        "ceiling": 12,
+        "cost": 6,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": 8,
+        "bidB": null,
+        "validA": true,
+        "validB": false,
+        "winner": "Taktik v2",
+        "winnerSeat": "A",
+        "profit": 2,
+        "explanation": "Taktik v2 (Seat A) bid 8; Zufall-fix (Seat B) passed. Only one valid bid. Taktik v2 spends 2 capacity and earns 2 (bid − cost 6).",
+        "capacityAfter": {
+          "A": 6,
+          "B": 0
+        },
+        "running": {
+          "first": 64,
+          "second": 36
+        }
+      },
+      {
+        "leg": 1,
+        "n": 26,
+        "size": 2,
+        "ceiling": 24,
+        "cost": 6,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": 18,
+        "bidB": null,
+        "validA": true,
+        "validB": false,
+        "winner": "Taktik v2",
+        "winnerSeat": "A",
+        "profit": 12,
+        "explanation": "Taktik v2 (Seat A) bid 18; Zufall-fix (Seat B) passed. Only one valid bid. Taktik v2 spends 2 capacity and earns 12 (bid − cost 6).",
+        "capacityAfter": {
+          "A": 4,
+          "B": 0
+        },
+        "running": {
+          "first": 76,
+          "second": 36
+        }
+      },
+      {
+        "leg": 1,
+        "n": 27,
+        "size": 3,
+        "ceiling": 9,
+        "cost": 9,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Taktik v2 (Seat A) passed; Zufall-fix (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 4,
+          "B": 0
+        },
+        "running": {
+          "first": 76,
+          "second": 36
+        }
+      },
+      {
+        "leg": 1,
+        "n": 28,
+        "size": 4,
+        "ceiling": 19,
+        "cost": 12,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": 16,
+        "bidB": null,
+        "validA": true,
+        "validB": false,
+        "winner": "Taktik v2",
+        "winnerSeat": "A",
+        "profit": 4,
+        "explanation": "Taktik v2 (Seat A) bid 16; Zufall-fix (Seat B) passed. Only one valid bid. Taktik v2 spends 4 capacity and earns 4 (bid − cost 12).",
+        "capacityAfter": {
+          "A": 0,
+          "B": 0
+        },
+        "running": {
+          "first": 80,
+          "second": 36
+        }
+      },
+      {
+        "leg": 1,
+        "n": 29,
+        "size": 5,
+        "ceiling": 22,
+        "cost": 15,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Taktik v2 (Seat A) passed; Zufall-fix (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 0,
+          "B": 0
+        },
+        "running": {
+          "first": 80,
+          "second": 36
+        }
+      },
+      {
+        "leg": 1,
+        "n": 30,
+        "size": 5,
+        "ceiling": 15,
+        "cost": 15,
+        "seatA": "Taktik v2",
+        "seatB": "Zufall-fix",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Taktik v2 (Seat A) passed; Zufall-fix (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 0,
+          "B": 0
+        },
+        "running": {
+          "first": 80,
+          "second": 36
+        }
+      },
+      {
+        "leg": 2,
+        "n": 1,
+        "size": 3,
+        "ceiling": 23,
+        "cost": 9,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": 10,
+        "bidB": 18,
+        "validA": true,
+        "validB": true,
+        "winner": "Zufall-fix",
+        "winnerSeat": "A",
+        "profit": 1,
+        "explanation": "Zufall-fix (Seat A) bid 10; Taktik v2 (Seat B) bid 18. Lowest valid bid wins. Zufall-fix spends 3 capacity and earns 1 (bid − cost 9).",
+        "capacityAfter": {
+          "A": 21,
+          "B": 24
+        },
+        "running": {
+          "first": 80,
+          "second": 37
+        }
+      },
+      {
+        "leg": 2,
+        "n": 2,
+        "size": 1,
+        "ceiling": 10,
+        "cost": 3,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": 7,
+        "bidB": 8,
+        "validA": true,
+        "validB": true,
+        "winner": "Zufall-fix",
+        "winnerSeat": "A",
+        "profit": 4,
+        "explanation": "Zufall-fix (Seat A) bid 7; Taktik v2 (Seat B) bid 8. Lowest valid bid wins. Zufall-fix spends 1 capacity and earns 4 (bid − cost 3).",
+        "capacityAfter": {
+          "A": 20,
+          "B": 24
+        },
+        "running": {
+          "first": 80,
+          "second": 41
+        }
+      },
+      {
+        "leg": 2,
+        "n": 3,
+        "size": 5,
+        "ceiling": 16,
+        "cost": 15,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": 16,
+        "bidB": null,
+        "validA": true,
+        "validB": false,
+        "winner": "Zufall-fix",
+        "winnerSeat": "A",
+        "profit": 1,
+        "explanation": "Zufall-fix (Seat A) bid 16; Taktik v2 (Seat B) passed. Only one valid bid. Zufall-fix spends 5 capacity and earns 1 (bid − cost 15).",
+        "capacityAfter": {
+          "A": 15,
+          "B": 24
+        },
+        "running": {
+          "first": 80,
+          "second": 42
+        }
+      },
+      {
+        "leg": 2,
+        "n": 4,
+        "size": 3,
+        "ceiling": 19,
+        "cost": 9,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": 15,
+        "validA": false,
+        "validB": true,
+        "winner": "Taktik v2",
+        "winnerSeat": "B",
+        "profit": 6,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) bid 15. Only one valid bid. Taktik v2 spends 3 capacity and earns 6 (bid − cost 9).",
+        "capacityAfter": {
+          "A": 15,
+          "B": 21
+        },
+        "running": {
+          "first": 86,
+          "second": 42
+        }
+      },
+      {
+        "leg": 2,
+        "n": 5,
+        "size": 3,
+        "ceiling": 8,
+        "cost": 9,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 15,
+          "B": 21
+        },
+        "running": {
+          "first": 86,
+          "second": 42
+        }
+      },
+      {
+        "leg": 2,
+        "n": 6,
+        "size": 2,
+        "ceiling": 21,
+        "cost": 6,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": 8,
+        "bidB": 16,
+        "validA": true,
+        "validB": true,
+        "winner": "Zufall-fix",
+        "winnerSeat": "A",
+        "profit": 2,
+        "explanation": "Zufall-fix (Seat A) bid 8; Taktik v2 (Seat B) bid 16. Lowest valid bid wins. Zufall-fix spends 2 capacity and earns 2 (bid − cost 6).",
+        "capacityAfter": {
+          "A": 13,
+          "B": 21
+        },
+        "running": {
+          "first": 86,
+          "second": 44
+        }
+      },
+      {
+        "leg": 2,
+        "n": 7,
+        "size": 2,
+        "ceiling": 26,
+        "cost": 6,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": 15,
+        "bidB": 19,
+        "validA": true,
+        "validB": true,
+        "winner": "Zufall-fix",
+        "winnerSeat": "A",
+        "profit": 9,
+        "explanation": "Zufall-fix (Seat A) bid 15; Taktik v2 (Seat B) bid 19. Lowest valid bid wins. Zufall-fix spends 2 capacity and earns 9 (bid − cost 6).",
+        "capacityAfter": {
+          "A": 11,
+          "B": 21
+        },
+        "running": {
+          "first": 86,
+          "second": 53
+        }
+      },
+      {
+        "leg": 2,
+        "n": 8,
+        "size": 1,
+        "ceiling": 19,
+        "cost": 3,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": 8,
+        "bidB": 13,
+        "validA": true,
+        "validB": true,
+        "winner": "Zufall-fix",
+        "winnerSeat": "A",
+        "profit": 5,
+        "explanation": "Zufall-fix (Seat A) bid 8; Taktik v2 (Seat B) bid 13. Lowest valid bid wins. Zufall-fix spends 1 capacity and earns 5 (bid − cost 3).",
+        "capacityAfter": {
+          "A": 10,
+          "B": 21
+        },
+        "running": {
+          "first": 86,
+          "second": 58
+        }
+      },
+      {
+        "leg": 2,
+        "n": 9,
+        "size": 3,
+        "ceiling": 14,
+        "cost": 9,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": 11,
+        "bidB": null,
+        "validA": true,
+        "validB": false,
+        "winner": "Zufall-fix",
+        "winnerSeat": "A",
+        "profit": 2,
+        "explanation": "Zufall-fix (Seat A) bid 11; Taktik v2 (Seat B) passed. Only one valid bid. Zufall-fix spends 3 capacity and earns 2 (bid − cost 9).",
+        "capacityAfter": {
+          "A": 7,
+          "B": 21
+        },
+        "running": {
+          "first": 86,
+          "second": 60
+        }
+      },
+      {
+        "leg": 2,
+        "n": 10,
+        "size": 2,
+        "ceiling": 18,
+        "cost": 6,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": 14,
+        "validA": false,
+        "validB": true,
+        "winner": "Taktik v2",
+        "winnerSeat": "B",
+        "profit": 8,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) bid 14. Only one valid bid. Taktik v2 spends 2 capacity and earns 8 (bid − cost 6).",
+        "capacityAfter": {
+          "A": 7,
+          "B": 19
+        },
+        "running": {
+          "first": 94,
+          "second": 60
+        }
+      },
+      {
+        "leg": 2,
+        "n": 11,
+        "size": 2,
+        "ceiling": 26,
+        "cost": 6,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": 13,
+        "bidB": 19,
+        "validA": true,
+        "validB": true,
+        "winner": "Zufall-fix",
+        "winnerSeat": "A",
+        "profit": 7,
+        "explanation": "Zufall-fix (Seat A) bid 13; Taktik v2 (Seat B) bid 19. Lowest valid bid wins. Zufall-fix spends 2 capacity and earns 7 (bid − cost 6).",
+        "capacityAfter": {
+          "A": 5,
+          "B": 19
+        },
+        "running": {
+          "first": 94,
+          "second": 67
+        }
+      },
+      {
+        "leg": 2,
+        "n": 12,
+        "size": 4,
+        "ceiling": 16,
+        "cost": 12,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 5,
+          "B": 19
+        },
+        "running": {
+          "first": 94,
+          "second": 67
+        }
+      },
+      {
+        "leg": 2,
+        "n": 13,
+        "size": 5,
+        "ceiling": 9,
+        "cost": 15,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 5,
+          "B": 19
+        },
+        "running": {
+          "first": 94,
+          "second": 67
+        }
+      },
+      {
+        "leg": 2,
+        "n": 14,
+        "size": 1,
+        "ceiling": 19,
+        "cost": 3,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": 14,
+        "bidB": 13,
+        "validA": true,
+        "validB": true,
+        "winner": "Taktik v2",
+        "winnerSeat": "B",
+        "profit": 10,
+        "explanation": "Zufall-fix (Seat A) bid 14; Taktik v2 (Seat B) bid 13. Lowest valid bid wins. Taktik v2 spends 1 capacity and earns 10 (bid − cost 3).",
+        "capacityAfter": {
+          "A": 5,
+          "B": 18
+        },
+        "running": {
+          "first": 104,
+          "second": 67
+        }
+      },
+      {
+        "leg": 2,
+        "n": 15,
+        "size": 5,
+        "ceiling": 21,
+        "cost": 15,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 5,
+          "B": 18
+        },
+        "running": {
+          "first": 104,
+          "second": 67
+        }
+      },
+      {
+        "leg": 2,
+        "n": 16,
+        "size": 4,
+        "ceiling": 13,
+        "cost": 12,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": 13,
+        "bidB": null,
+        "validA": true,
+        "validB": false,
+        "winner": "Zufall-fix",
+        "winnerSeat": "A",
+        "profit": 1,
+        "explanation": "Zufall-fix (Seat A) bid 13; Taktik v2 (Seat B) passed. Only one valid bid. Zufall-fix spends 4 capacity and earns 1 (bid − cost 12).",
+        "capacityAfter": {
+          "A": 1,
+          "B": 18
+        },
+        "running": {
+          "first": 104,
+          "second": 68
+        }
+      },
+      {
+        "leg": 2,
+        "n": 17,
+        "size": 4,
+        "ceiling": 27,
+        "cost": 12,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": 20,
+        "validA": false,
+        "validB": true,
+        "winner": "Taktik v2",
+        "winnerSeat": "B",
+        "profit": 8,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) bid 20. Only one valid bid. Taktik v2 spends 4 capacity and earns 8 (bid − cost 12).",
+        "capacityAfter": {
+          "A": 1,
+          "B": 14
+        },
+        "running": {
+          "first": 112,
+          "second": 68
+        }
+      },
+      {
+        "leg": 2,
+        "n": 18,
+        "size": 4,
+        "ceiling": 8,
+        "cost": 12,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 1,
+          "B": 14
+        },
+        "running": {
+          "first": 112,
+          "second": 68
+        }
+      },
+      {
+        "leg": 2,
+        "n": 19,
+        "size": 5,
+        "ceiling": 10,
+        "cost": 15,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 1,
+          "B": 14
+        },
+        "running": {
+          "first": 112,
+          "second": 68
+        }
+      },
+      {
+        "leg": 2,
+        "n": 20,
+        "size": 1,
+        "ceiling": 8,
+        "cost": 3,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": 6,
+        "validA": false,
+        "validB": true,
+        "winner": "Taktik v2",
+        "winnerSeat": "B",
+        "profit": 3,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) bid 6. Only one valid bid. Taktik v2 spends 1 capacity and earns 3 (bid − cost 3).",
+        "capacityAfter": {
+          "A": 1,
+          "B": 13
+        },
+        "running": {
+          "first": 115,
+          "second": 68
+        }
+      },
+      {
+        "leg": 2,
+        "n": 21,
+        "size": 4,
+        "ceiling": 19,
+        "cost": 12,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 1,
+          "B": 13
+        },
+        "running": {
+          "first": 115,
+          "second": 68
+        }
+      },
+      {
+        "leg": 2,
+        "n": 22,
+        "size": 4,
+        "ceiling": 14,
+        "cost": 12,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 1,
+          "B": 13
+        },
+        "running": {
+          "first": 115,
+          "second": 68
+        }
+      },
+      {
+        "leg": 2,
+        "n": 23,
+        "size": 2,
+        "ceiling": 15,
+        "cost": 6,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": 11,
+        "validA": false,
+        "validB": true,
+        "winner": "Taktik v2",
+        "winnerSeat": "B",
+        "profit": 5,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) bid 11. Only one valid bid. Taktik v2 spends 2 capacity and earns 5 (bid − cost 6).",
+        "capacityAfter": {
+          "A": 1,
+          "B": 11
+        },
+        "running": {
+          "first": 120,
+          "second": 68
+        }
+      },
+      {
+        "leg": 2,
+        "n": 24,
+        "size": 4,
+        "ceiling": 9,
+        "cost": 12,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 1,
+          "B": 11
+        },
+        "running": {
+          "first": 120,
+          "second": 68
+        }
+      },
+      {
+        "leg": 2,
+        "n": 25,
+        "size": 2,
+        "ceiling": 12,
+        "cost": 6,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": 9,
+        "validA": false,
+        "validB": true,
+        "winner": "Taktik v2",
+        "winnerSeat": "B",
+        "profit": 3,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) bid 9. Only one valid bid. Taktik v2 spends 2 capacity and earns 3 (bid − cost 6).",
+        "capacityAfter": {
+          "A": 1,
+          "B": 9
+        },
+        "running": {
+          "first": 123,
+          "second": 68
+        }
+      },
+      {
+        "leg": 2,
+        "n": 26,
+        "size": 2,
+        "ceiling": 24,
+        "cost": 6,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": 15,
+        "validA": false,
+        "validB": true,
+        "winner": "Taktik v2",
+        "winnerSeat": "B",
+        "profit": 9,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) bid 15. Only one valid bid. Taktik v2 spends 2 capacity and earns 9 (bid − cost 6).",
+        "capacityAfter": {
+          "A": 1,
+          "B": 7
+        },
+        "running": {
+          "first": 132,
+          "second": 68
+        }
+      },
+      {
+        "leg": 2,
+        "n": 27,
+        "size": 3,
+        "ceiling": 9,
+        "cost": 9,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 1,
+          "B": 7
+        },
+        "running": {
+          "first": 132,
+          "second": 68
+        }
+      },
+      {
+        "leg": 2,
+        "n": 28,
+        "size": 4,
+        "ceiling": 19,
+        "cost": 12,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": 16,
+        "validA": false,
+        "validB": true,
+        "winner": "Taktik v2",
+        "winnerSeat": "B",
+        "profit": 4,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) bid 16. Only one valid bid. Taktik v2 spends 4 capacity and earns 4 (bid − cost 12).",
+        "capacityAfter": {
+          "A": 1,
+          "B": 3
+        },
+        "running": {
+          "first": 136,
+          "second": 68
+        }
+      },
+      {
+        "leg": 2,
+        "n": 29,
+        "size": 5,
+        "ceiling": 22,
+        "cost": 15,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 1,
+          "B": 3
+        },
+        "running": {
+          "first": 136,
+          "second": 68
+        }
+      },
+      {
+        "leg": 2,
+        "n": 30,
+        "size": 5,
+        "ceiling": 15,
+        "cost": 15,
+        "seatA": "Zufall-fix",
+        "seatB": "Taktik v2",
+        "bidA": null,
+        "bidB": null,
+        "validA": false,
+        "validB": false,
+        "winner": null,
+        "winnerSeat": null,
+        "profit": 0,
+        "explanation": "Zufall-fix (Seat A) passed; Taktik v2 (Seat B) passed. No valid bid — order goes to nobody.",
+        "capacityAfter": {
+          "A": 1,
+          "B": 3
+        },
+        "running": {
+          "first": 136,
+          "second": 68
+        }
+      }
+    ]
+  },
+  "league": {
+    "seeds": [
+      "league-1",
+      "league-2"
+    ],
+    "duels": 40,
+    "rows": [
+      {
+        "id": "taktik-v2",
+        "name": "Taktik v2",
+        "played": 16,
+        "wins": 16,
+        "draws": 0,
+        "losses": 0,
+        "points": 48,
+        "scoreTotal": 2715,
+        "avgScore": 169.6875
+      },
+      {
+        "id": "marge",
+        "name": "Marge",
+        "played": 16,
+        "wins": 11,
+        "draws": 0,
+        "losses": 5,
+        "points": 33,
+        "scoreTotal": 2602,
+        "avgScore": 162.625
+      },
+      {
+        "id": "taktik-v1",
+        "name": "Taktik v1",
+        "played": 16,
+        "wins": 8,
+        "draws": 0,
+        "losses": 8,
+        "points": 24,
+        "scoreTotal": 1954,
+        "avgScore": 122.125
+      },
+      {
+        "id": "zufall-fix",
+        "name": "Zufall-fix",
+        "played": 16,
+        "wins": 4,
+        "draws": 0,
+        "losses": 12,
+        "points": 12,
+        "scoreTotal": 1152,
+        "avgScore": 72
+      },
+      {
+        "id": "sprint",
+        "name": "Sprint",
+        "played": 16,
+        "wins": 1,
+        "draws": 0,
+        "losses": 15,
+        "points": 3,
+        "scoreTotal": 985,
+        "avgScore": 61.5625
+      }
+    ]
+  },
+  "compare": {
+    "nameX": "Taktik v1",
+    "nameY": "Taktik v2",
+    "totalX": 1039,
+    "totalY": 1425,
+    "diff": 386,
+    "winsX": 5,
+    "winsY": 7,
+    "matches": [
+      {
+        "opponent": "Sprint",
+        "seed": "compare-1",
+        "scoreX": 60,
+        "oppScoreX": 66,
+        "hashX": "0fbc84c921439",
+        "scoreY": 50,
+        "oppScoreY": 66,
+        "hashY": "3992bb927025c",
+        "diff": -10
+      },
+      {
+        "opponent": "Sprint",
+        "seed": "compare-2",
+        "scoreX": 56,
+        "oppScoreX": 78,
+        "hashX": "fd615f1b175f3",
+        "scoreY": 56,
+        "oppScoreY": 78,
+        "hashY": "8936b637f16af",
+        "diff": 0
+      },
+      {
+        "opponent": "Sprint",
+        "seed": "compare-3",
+        "scoreX": 96,
+        "oppScoreX": 50,
+        "hashX": "558c6dcba2b69",
+        "scoreY": 114,
+        "oppScoreY": 50,
+        "hashY": "3317074da2e2b",
+        "diff": 18
+      },
+      {
+        "opponent": "Marge",
+        "seed": "compare-1",
+        "scoreX": 178,
+        "oppScoreX": 154,
+        "hashX": "677bbabba53c8",
+        "scoreY": 255,
+        "oppScoreY": 73,
+        "hashY": "0eab53b7c6b6a",
+        "diff": 77
+      },
+      {
+        "opponent": "Marge",
+        "seed": "compare-2",
+        "scoreX": 134,
+        "oppScoreX": 268,
+        "hashX": "fa50af84ead22",
+        "scoreY": 280,
+        "oppScoreY": 76,
+        "hashY": "7dc7cad077d70",
+        "diff": 146
+      },
+      {
+        "opponent": "Marge",
+        "seed": "compare-3",
+        "scoreX": 132,
+        "oppScoreX": 172,
+        "hashX": "7f3b403bdd503",
+        "scoreY": 205,
+        "oppScoreY": 106,
+        "hashY": "9ed7e2d04bb17",
+        "diff": 73
+      },
+      {
+        "opponent": "Zufall-fix",
+        "seed": "compare-1",
+        "scoreX": 116,
+        "oppScoreX": 88,
+        "hashX": "10c80a71cfad7",
+        "scoreY": 121,
+        "oppScoreY": 104,
+        "hashY": "1c908a7c5a803",
+        "diff": 5
+      },
+      {
+        "opponent": "Zufall-fix",
+        "seed": "compare-2",
+        "scoreX": 157,
+        "oppScoreX": 31,
+        "hashX": "d8f62ce511f2c",
+        "scoreY": 199,
+        "oppScoreY": 89,
+        "hashY": "99e09ea636e79",
+        "diff": 42
+      },
+      {
+        "opponent": "Zufall-fix",
+        "seed": "compare-3",
+        "scoreX": 110,
+        "oppScoreX": 58,
+        "hashX": "e4a5b7642cb98",
+        "scoreY": 145,
+        "oppScoreY": 72,
+        "hashY": "0398a5dbe7a64",
+        "diff": 35
+      }
+    ],
+    "changed": [
+      {
+        "opponent": "Sprint",
+        "seed": "compare-1",
+        "leg": 1,
+        "orderIndex": 2,
+        "order": {
+          "size": 4,
+          "ceiling": 27,
+          "cost": 12
+        },
+        "outcomeX": "won",
+        "outcomeY": "won",
+        "profitX": 8,
+        "profitY": 10
+      },
+      {
+        "opponent": "Sprint",
+        "seed": "compare-1",
+        "leg": 1,
+        "orderIndex": 5,
+        "order": {
+          "size": 4,
+          "ceiling": 27,
+          "cost": 12
+        },
+        "outcomeX": "won",
+        "outcomeY": "won",
+        "profitX": 8,
+        "profitY": 10
+      },
+      {
+        "opponent": "Sprint",
+        "seed": "compare-1",
+        "leg": 1,
+        "orderIndex": 9,
+        "order": {
+          "size": 5,
+          "ceiling": 26,
+          "cost": 15
+        },
+        "outcomeX": "won",
+        "outcomeY": "nobody",
+        "profitX": 6,
+        "profitY": 0
+      },
+      {
+        "opponent": "Sprint",
+        "seed": "compare-1",
+        "leg": 1,
+        "orderIndex": 21,
+        "order": {
+          "size": 5,
+          "ceiling": 26,
+          "cost": 15
+        },
+        "outcomeX": "won",
+        "outcomeY": "nobody",
+        "profitX": 3,
+        "profitY": 0
+      },
+      {
+        "opponent": "Sprint",
+        "seed": "compare-1",
+        "leg": 1,
+        "orderIndex": 22,
+        "order": {
+          "size": 5,
+          "ceiling": 25,
+          "cost": 15
+        },
+        "outcomeX": "won",
+        "outcomeY": "nobody",
+        "profitX": 5,
+        "profitY": 0
+      },
+      {
+        "opponent": "Sprint",
+        "seed": "compare-1",
+        "leg": 1,
+        "orderIndex": 23,
+        "order": {
+          "size": 4,
+          "ceiling": 25,
+          "cost": 12
+        },
+        "outcomeX": "nobody",
+        "outcomeY": "won",
+        "profitX": 0,
+        "profitY": 5
+      },
+      {
+        "opponent": "Sprint",
+        "seed": "compare-1",
+        "leg": 2,
+        "orderIndex": 2,
+        "order": {
+          "size": 4,
+          "ceiling": 27,
+          "cost": 12
+        },
+        "outcomeX": "won",
+        "outcomeY": "won",
+        "profitX": 8,
+        "profitY": 10
+      },
+      {
+        "opponent": "Sprint",
+        "seed": "compare-1",
+        "leg": 2,
+        "orderIndex": 5,
+        "order": {
+          "size": 4,
+          "ceiling": 27,
+          "cost": 12
+        },
+        "outcomeX": "won",
+        "outcomeY": "won",
+        "profitX": 8,
+        "profitY": 10
+      }
+    ],
+    "changedCount": 184
+  }
+}
