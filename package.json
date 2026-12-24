@@ -1,0 +1,1 @@
+{"description":"BotArena: a replayable sealed-bid duel arena for autonomous bots","license":"MIT","name":"botarena-makefun","private":true,"scripts":{"shots":"python3 tools/shots.py","shots-data":"node tools/shots-data.mjs","test":"node --test test/engine.test.mjs"},"type":"module","version":"1.0.0"}
